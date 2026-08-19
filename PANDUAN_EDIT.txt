@@ -1,0 +1,34 @@
+PANDUAN EDIT CEPAT
+===================
+
+FILE UTAMA
+index.html
+
+GANTI HARGA
+Cari:
+Rp349K / 349000
+Rp649K / 649000
+Rp999K / 999000
+
+GANTI WHATSAPP
+Cari semua:
+6281555882298
+
+GANTI EMAIL
+Cari:
+bimatitonio15@gmail.com
+
+GANTI URL WEBSITE
+Saat ini:
+https://bimatitonio.github.io/jasa-website/
+
+Jika repo/domain berubah, ganti URL tersebut pada:
+- index.html
+- robots.txt
+- sitemap.xml
+
+PORTFOLIO
+Cari bagian:
+id="portfolio"
+
+Tambahkan project klien hanya jika memang benar pernah dikerjakan.
